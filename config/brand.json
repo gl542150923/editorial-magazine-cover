@@ -1,22 +1,30 @@
 {
-  "version": "3.1.0",
+  "version": "3.2.0",
+  "workflow": {
+    "defaultCandidates": 4,
+    "requireRecommendation": true,
+    "subjectPolicy": "auto-portrait-or-visual-or-mixed",
+    "note": "Track A allows non-portrait covers for visual works; AI autonomously decides portrait, no-person, or mixed candidates based on content and copy, delivers 4 differentiated primary-ratio candidates with a #1 recommendation for user sign-off, then renders companion ratios."
+  },
   "identity": {
     "portraitDir": "assets/identity",
-    "note": "Place your own clean front-facing portrait photo (e.g. me.jpg) inside assets/identity/ (gitignored for privacy). Used as the consistent likeness reference when generating fresh Track A cinema stills."
+    "note": "Place your own clean front-facing portrait photo (e.g. me.jpg) inside assets/identity/ (gitignored for privacy). Used as the consistent likeness reference when a Track A cover features the creator; optional for pure visual/scenic works."
   },
   "formats": {
     "3:4": {
       "name": "竖版封面（3:4 · 视频号 / 小红书 / 抖音主页网格）",
       "width": 1080,
       "height": 1440,
-      "track": "portrait-cinema",
+      "track": "cinema-editorial",
+      "allowNoPerson": true,
       "safeMargin": { "top": 72, "right": 80, "bottom": 140, "left": 80 }
     },
     "4:3": {
       "name": "横版封面（4:3 · 横屏视频 / 专栏画报）",
       "width": 1440,
       "height": 1080,
-      "track": "portrait-cinema",
+      "track": "cinema-editorial",
+      "allowNoPerson": true,
       "safeMargin": { "top": 72, "right": 96, "bottom": 84, "left": 96 }
     },
     "2.35:1": {

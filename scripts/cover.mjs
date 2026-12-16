@@ -1,23 +1,29 @@
 #!/usr/bin/env node
 /**
- * Aliang Editorial Cinema Cover Generator (v3.0 — 8 Flagship Masters × 3 Locked Ratios)
+ * Aliang Editorial Cinema Cover Generator (v3.2 — 12 Flagship Masters × 3 Locked Ratios)
  *
- * 8 Flagship Masters (--template):
+ * Track A — 8 Cinema Editorial Masters (3:4 & 4:3, portrait or visual/no-person):
  *   Dark Cinema (5):
  *     D1 / gq-depth      : Midnight Black / Soft White / Acid Lime — GQ Depth-Sandwich + Hard Sans
  *     D2 / navy-thirds   : Deep Navy / Warm Cream / Coral — Asymmetric Thirds + 2:1 Serif
  *     D3 / wong-wide     : Forest Green / Sand Beige / Electric Purple — Wide Atmospheric + HuiwenMincho
  *     D4 / cobalt-ghost  : Cobalt Blue / Soft White / Acid Lime — Ghost Outline Depth + Highlighter Block
- *     D5 / noir-numeral  : Charcoal Noir / Warm Paper / Vermilion Amber — Sculptural Numeral + Side Profile
+ *     D5 / noir-numeral  : Charcoal Noir / Warm Paper / Vermilion Amber — Sculptural Numeral + Chiaroscuro
  *   Daylight Editorial (3):
  *     L1 / warm-daylight : Warm Paper / Deep Ink / Burnt Amber — Kinfolk Thirds Daylight Serif
  *     L2 / cream-cobalt  : Cream Stone / Deep Cobalt / Vermilion — Daylight Depth-Sandwich Serif
  *     L3 / nordic-tech   : Nordic Silver Concrete / Charcoal / Cerulean — Architectural Numeral + Hard Sans
  *
+ * Track B — 4 WeChat Cinemascope Art Gallery Masters (Pure 2.35:1, no 1:1 crop restriction):
+ *     W1 / oil-painting  : Impasto Oil Painting (Turner × Hopper)
+ *     W2 / surreal-arch  : Light Surreal Architecture (Magritte × Ando)
+ *     W3 / woodblock     : Modern Ukiyo-e Woodblock Scroll (Kawase Hasui)
+ *     W4 / bauhaus-prism : Bauhaus Optical Still-Life Sculpture (Wallpaper*)
+ *
  * Strictly 3 Ratios ONLY (--ratio):
  *   3:4     (1080 x 1440)
  *   4:3     (1440 x 1080)
- *   2.35:1  (1800 x 766, core headline & portrait locked in centered 766x766 1:1 safe box)
+ *   2.35:1  (1800 x 766)
  *
  * Inline Highlight Syntax:
  *   Wrap highlighted keywords in square brackets, e.g. --title "先做件[小事]" or --line2 "动手[直接造]"
@@ -221,6 +227,7 @@ function parseArgs(argv) {
     else if (a === "--all-ratios") opts.ratios.push("3:4", "4:3", "2.35:1");
     else if (a === "--image" || a === "-i") opts.image = argv[++i];
     else if (a === "--cutout") opts.cutout = argv[++i];
+    else if (a === "--no-cutout") opts.noCutout = true;
     else if (a === "--en") opts.en = argv[++i];
     else if (a === "--num") opts.num = argv[++i];
     else if (a === "--num-label") opts.numLabel = argv[++i];
@@ -298,8 +305,20 @@ function ensureCutout(imageAbsPath, explicitCutoutPath) {
   );
   if (fs.existsSync(cached)) return cached;
   fs.mkdirSync(path.dirname(cached), { recursive: true });
-  execFileSync("swift", [CUTOUT_SCRIPT, imageAbsPath, cached], { stdio: "inherit" });
-  return cached;
+  try {
+    execFileSync("swift", [CUTOUT_SCRIPT, imageAbsPath, cached], { stdio: ["ignore", "inherit", "pipe"] });
+    return cached;
+  } catch (err) {
+    const stderr = err && err.stderr ? err.stderr.toString("utf8") : "";
+    if (stderr.includes("No foreground subject detected")) {
+      console.warn(
+        "Warning: No foreground subject detected for cutout; continuing without depth-sandwich layer (pass --no-cutout to skip detection)."
+      );
+      return "";
+    }
+    if (stderr) process.stderr.write(stderr);
+    throw err;
+  }
 }
 
 const GRAIN_SVG = (opacity = 0.042, blend = "overlay") =>
@@ -436,7 +455,7 @@ function buildHtml(tpl, ratioKey, data) {
         <img class="still-bg" src="${imgUrl}" alt="" />
         <div class="top-vignette"></div>
         <div class="masthead-back">${escapeHtml(data.en)}</div>
-        <img class="still-fg" src="${cutUrl}" alt="" />
+        ${cutUrl ? `<img class="still-fg" src="${cutUrl}" alt="" />` : ""}
         <div class="bottom-scrim"></div>
         <div class="title-block">
           ${data.tag ? `<div class="eyebrow"><span class="eyebrow-bar"></span><span class="eyebrow-text">${escapeHtml(data.tag)}</span></div>` : ""}
@@ -736,7 +755,7 @@ function buildHtml(tpl, ratioKey, data) {
         <div class="ghost-stack">
           ${ghostLines.map((w, i) => `<div class="ghost-word ${i > 0 ? "second" : ""}">${escapeHtml(w)}</div>`).join("")}
         </div>
-        <img class="still-fg" src="${cutUrl}" alt="" />
+        ${cutUrl ? `<img class="still-fg" src="${cutUrl}" alt="" />` : ""}
         <div class="scrim"></div>
         <div class="bottom-punch">
           ${data.line1 ? `<div class="cn-top">${escapeHtml(data.line1)}</div>` : ""}
@@ -923,7 +942,7 @@ function buildHtml(tpl, ratioKey, data) {
         ${isW ? `<img class="wing-bg" src="${imgUrl}" alt="" />` : ""}
         <img class="still-bg" src="${imgUrl}" alt="" />
         <div class="masthead-back">${escapeHtml(data.en)}</div>
-        <img class="still-fg" src="${cutUrl}" alt="" />
+        ${cutUrl ? `<img class="still-fg" src="${cutUrl}" alt="" />` : ""}
         <div class="bottom-scrim"></div>
         <div class="title-block">
           ${data.tag ? `<div class="eyebrow"><span class="dot"></span>${escapeHtml(data.tag)}<span class="dot"></span></div>` : ""}
@@ -1281,7 +1300,7 @@ function wrapDoc(css, body) {
 function main() {
   const opts = parseArgs(process.argv);
   if (opts.list) {
-    console.log("Track A — Portrait Cinema Masters (3:4 & 4:3 — 5 Dark + 3 Light):");
+    console.log("Track A — Cinema Editorial Masters (3:4 & 4:3 — Portrait or Visual/No-Person, 5 Dark + 3 Light):");
     for (const k of ["D1", "D2", "D3", "D4", "D5", "L1", "L2", "L3"]) {
       console.log(`  ${k} (${DEFAULTS[k].tone}): ${DEFAULTS[k].name}`);
     }
@@ -1313,7 +1332,7 @@ function main() {
   }
 
   let cutoutAbs = "";
-  if (def.needsCutout) {
+  if (def.needsCutout && !opts.noCutout) {
     const candidateCutout = opts.cutout
       ? path.resolve(WORKSPACE_ROOT, opts.cutout)
       : !opts.image && def.cutout
