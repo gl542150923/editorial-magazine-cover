@@ -1,0 +1,130 @@
+/* Editorial Magazine Cover — Local Static Font Stack (Zero CDN Dependency) */
+
+/* 核心高反差中文衬线主标题（思源宋体 SemiBold 600 / Bold 700，完整静态全字库） */
+@font-face {
+  font-family: "SourceHanSerifCN";
+  src: url("./SourceHanSerifCN-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "SourceHanSerifCN";
+  src: url("./SourceHanSerifCN-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+
+/* 人文书卷高反差衬线主标题（汇文明朝体） */
+@font-face {
+  font-family: "HuiwenMincho";
+  src: url("./HuiwenMincho.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+}
+
+/* 强冲击硬朗中文标题（阿里妈妈数黑体 Bold） */
+@font-face {
+  font-family: "AlimamaShuHeiTi";
+  src: url("./AlimamaShuHeiTi-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+
+/* 现代中文无衬线（HarmonyOS Sans SC Medium / Bold） */
+@font-face {
+  font-family: "HarmonyOSSansSC";
+  src: url("./HarmonyOS_Sans_SC_Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "HarmonyOSSansSC";
+  src: url("./HarmonyOS_Sans_SC_Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+
+/* 超大超窄英文刊头（Anton / Bebas Neue） */
+@font-face {
+  font-family: "Anton";
+  src: url("./Anton-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "BebasNeue";
+  src: url("./BebasNeue-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+/* 高反差细高斜体英文衬线（当代画廊策展风首选 — Instrument Serif Italic） */
+@font-face {
+  font-family: "InstrumentSerif";
+  src: url("./InstrumentSerif-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: block;
+}
+
+/* 高反差英文衬线刊头（DM Serif Display Normal / Italic） */
+@font-face {
+  font-family: "DMSerifDisplay";
+  src: url("./DMSerifDisplay-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "DMSerifDisplay";
+  src: url("./DMSerifDisplay-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: block;
+}
+
+/* 现代英文无衬线与窄高无衬线（Inter / Inter Tight） */
+@font-face {
+  font-family: "Inter";
+  src: url("./Inter-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("./Inter-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "InterTight";
+  src: url("./InterTight-800-normal.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: block;
+}
+
+/* 编辑部元数据与期号编号（JetBrains Mono） */
+@font-face {
+  font-family: "JetBrainsMono";
+  src: url("./JetBrainsMono-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: block;
+}

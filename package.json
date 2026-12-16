@@ -1,0 +1,15 @@
+{
+  "name": "editorial-magazine-cover",
+  "version": "3.1.0",
+  "type": "module",
+  "description": "Dual-track editorial cinema & museum-grade magazine cover generator skill (12 locked masters × 3 formats: 3:4, 4:3, 2.35:1) with local commercial-free fonts and Apple Vision depth-sandwich cutouts.",
+  "license": "MIT",
+  "scripts": {
+    "list": "node scripts/cover.mjs --list",
+    "cover": "node scripts/cover.mjs",
+    "render": "node scripts/render.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.52.0"
+  }
+}

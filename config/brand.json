@@ -1,0 +1,172 @@
+{
+  "version": "3.1.0",
+  "identity": {
+    "portraitDir": "assets/identity",
+    "note": "Place your own clean front-facing portrait photo (e.g. me.jpg) inside assets/identity/ (gitignored for privacy). Used as the consistent likeness reference when generating fresh Track A cinema stills."
+  },
+  "formats": {
+    "3:4": {
+      "name": "竖版封面（3:4 · 视频号 / 小红书 / 抖音主页网格）",
+      "width": 1080,
+      "height": 1440,
+      "track": "portrait-cinema",
+      "safeMargin": { "top": 72, "right": 80, "bottom": 140, "left": 80 }
+    },
+    "4:3": {
+      "name": "横版封面（4:3 · 横屏视频 / 专栏画报）",
+      "width": 1440,
+      "height": 1080,
+      "track": "portrait-cinema",
+      "safeMargin": { "top": 72, "right": 96, "bottom": 84, "left": 96 }
+    },
+    "2.35:1": {
+      "name": "公众号宽银幕首图（2.35:1 · 纯宽屏艺术策展构图）",
+      "width": 1800,
+      "height": 766,
+      "track": "wechat-art",
+      "safeMargin": { "top": 64, "right": 112, "bottom": 64, "left": 112 }
+    }
+  },
+  "hardBans": [
+    "Only 3 aspect ratios allowed: 3:4, 4:3, and 2.35:1",
+    "No top micro-tag bars (e.g. // AI BUILDER, LEARN BY DOING, — DEEP FOCUS —)",
+    "No fake issue numbers, dates, author footer bars, or decorative corner slogans",
+    "No generic rounded APP pill buttons (border-radius: 999px)",
+    "No pure #000000 black or #FFFFFF white, and no remote CDN fonts"
+  ],
+  "masters": {
+    "D1": {
+      "slug": "gq-depth",
+      "name": "GQ 景深穿插大片流",
+      "tone": "dark",
+      "needsCutout": true,
+      "defaultImage": "assets/demo_portraits/D1_midnight_lime.jpg",
+      "defaultCutout": "assets/cutouts/D1_midnight_lime_cutout.png",
+      "palette603010": { "60": "#0B0B0C", "30": "#F4F5F7", "10": "#C6F432" },
+      "fonts": { "display": "Anton", "cn": "AlimamaShuHeiTi", "latinInline": "InterTight", "sub": "HarmonyOSSansSC" },
+      "camera": "近中景正面主角，顶部预留 40% 深暗空间供 Anton 巨字穿插，酸橙绿边缘轮廓光",
+      "bestFor": "AI 实操、核心效率系统、代表作"
+    },
+    "D2": {
+      "slug": "navy-thirds",
+      "name": "三分法左对齐剧照流",
+      "tone": "dark",
+      "needsCutout": false,
+      "defaultImage": "assets/demo_portraits/D2_navy_coral.jpg",
+      "palette603010": { "60": "#14213D", "30": "#F4EDE0", "10": "#FF6B5B" },
+      "fonts": { "display": "InstrumentSerif Italic", "cn": "SourceHanSerifCN Bold", "sub": "HarmonyOSSansSC" },
+      "camera": "严格三分法：人物居右侧 1/3 望向左方，左侧 55% 为干净深海蓝夜空，珊瑚红日落轮廓光",
+      "bestFor": "破局方法论、成长行动、深度思考"
+    },
+    "D3": {
+      "slug": "wong-wide",
+      "name": "王家卫大远景压底诗意流",
+      "tone": "dark",
+      "needsCutout": false,
+      "defaultImage": "assets/demo_portraits/D3_forest_purple.jpg",
+      "palette603010": { "60": "#1F3D2B", "30": "#E8DCC4", "10": "#C2A8FF" },
+      "fonts": { "display": "DMSerifDisplay", "cn": "HuiwenMincho", "sub": "HarmonyOSSansSC" },
+      "camera": "中全景大空间（手插兜站姿），上半幅 50% 为深森绿纵深环境，微弱电光紫霓虹反光",
+      "bestFor": "长期主义、心流、深夜人文共鸣"
+    },
+    "D4": {
+      "slug": "cobalt-ghost",
+      "name": "克莱因蓝镂空巨字 + 荧光高亮流",
+      "tone": "dark",
+      "needsCutout": true,
+      "defaultImage": "assets/demo_portraits/D4_cobalt_corridor.jpg",
+      "defaultCutout": "assets/cutouts/D4_cobalt_corridor_cutout.png",
+      "palette603010": { "60": "#0A2463", "30": "#F4F5F7", "10": "#B9FC01" },
+      "fonts": { "display": "BebasNeue (Ghost Outline)", "cn": "AlimamaShuHeiTi", "sub": "HarmonyOSSansSC" },
+      "camera": "宽敞克莱因蓝清水混凝土走廊中景半身（绝不用大头照），头部切入双层镂空巨字，酸橙绿轮廓光",
+      "bestFor": "硬核工具、反教程实战、强钩子爆款"
+    },
+    "D5": {
+      "slug": "noir-numeral",
+      "name": "雕塑巨数锚点 · 侧颜明暗流",
+      "tone": "dark",
+      "needsCutout": false,
+      "defaultImage": "assets/demo_portraits/D5_amber_noir.jpg",
+      "palette603010": { "60": "#141416", "30": "#F4EDE0", "10": "#F06A38" },
+      "fonts": { "numeral": "DMSerifDisplay Italic", "cn": "SourceHanSerifCN Bold", "sub": "HarmonyOSSansSC" },
+      "camera": "Roger Deakins 百叶窗斜光 3/4 侧颜特写居右下角，左上 45% 为丝绒暗影留给巨型斜体数字",
+      "bestFor": "年龄/数字主题、深夜复盘、认知反熵增"
+    },
+    "L1": {
+      "slug": "warm-daylight",
+      "name": "暖纸晨光 · Kinfolk 清透流",
+      "tone": "light",
+      "needsCutout": false,
+      "defaultImage": "assets/demo_portraits/L1_warm_daylight.jpg",
+      "palette603010": { "60": "#F4EFE6", "30": "#181A1F", "10": "#C45318" },
+      "fonts": { "display": "InstrumentSerif Italic", "cn": "SourceHanSerifCN Bold", "sub": "HarmonyOSSansSC" },
+      "camera": "Portra 400 日光晨景，人物居右下三分之一望向窗影，左上 55% 为干净暖白灰泥墙（与 D2 昼夜镜像）",
+      "bestFor": "清醒复盘、反内耗、生活秩序、主页浅色提亮"
+    },
+    "L2": {
+      "slug": "cream-cobalt",
+      "name": "奶油宝蓝 · 浅底景深穿插流",
+      "tone": "light",
+      "needsCutout": true,
+      "defaultImage": "assets/demo_portraits/L2_cream_cobalt.jpg",
+      "defaultCutout": "assets/cutouts/L2_cream_cobalt_cutout.png",
+      "palette603010": { "60": "#F4ECE0", "30": "#0032A8", "10": "#FF5545" },
+      "fonts": { "display": "Anton", "cn": "SourceHanSerifCN Bold", "sub": "HarmonyOSSansSC" },
+      "camera": "阳光奶油石墙 + 深藏青外套（天然上浅下深），发顶切入深宝蓝巨字（与 D1 浅底双胞胎）",
+      "bestFor": "深度专注、个人品牌、主页墙浅色视觉锤"
+    },
+    "L3": {
+      "slug": "nordic-tech",
+      "name": "北欧银白建筑 · 极简科技数字流",
+      "tone": "light",
+      "needsCutout": false,
+      "defaultImage": "assets/demo_portraits/L3_nordic_concrete.jpg",
+      "palette603010": { "60": "#E8ECEF", "30": "#14171F", "10": "#0369A1" },
+      "fonts": { "numeral": "DMSerifDisplay Italic", "cn": "AlimamaShuHeiTi", "sub": "HarmonyOSSansSC" },
+      "camera": "安藤忠雄风清水混凝土美术馆日光采光，黑夹克人物立于中下，上方 45% 纯净银白建筑留白",
+      "bestFor": "AI 工作流、一人公司系统、工具实测拆解"
+    }
+  },
+  "wechatArtMasters": {
+    "W1": {
+      "slug": "oil-painting",
+      "name": "古典厚涂油画 · 宽银幕史诗流（2.35:1 专属）",
+      "tone": "dark-art",
+      "defaultArt": "assets/wechat_art/W1_oil_lighthouse.jpg",
+      "palette603010": { "60": "#0D1622", "30": "#F6ECD8", "10": "#F6B254" },
+      "fonts": { "display": "InstrumentSerif Italic", "cn": "HuiwenMincho", "sub": "HarmonyOSSansSC" },
+      "artDirection": "透纳 × 爱德华·霍珀厚涂油画刮刀笔触（无真人），左暗云排大字，右三分之一孤光灯塔/视觉隐喻",
+      "bestFor": "深夜破局、30+ 人生思考、深度长文"
+    },
+    "W2": {
+      "slug": "surreal-arch",
+      "name": "浅色超现实建筑诗意画（2.35:1 专属）",
+      "tone": "light-art",
+      "defaultArt": "assets/wechat_art/W2_surreal_doorway.jpg",
+      "palette603010": { "60": "#EFE9DF", "30": "#16181D", "10": "#C45318" },
+      "fonts": { "display": "InstrumentSerif Italic", "cn": "SourceHanSerifCN Bold", "sub": "HarmonyOSSansSC" },
+      "artDirection": "马格利特 × 安藤忠雄浅暖砂岩晨雾建筑梦境（无真人），左留白天空排炭黑衬线，右三分之一金色拱门/光束",
+      "bestFor": "清醒复盘、生活秩序、反内耗、浅色提亮"
+    },
+    "W3": {
+      "slug": "woodblock",
+      "name": "现代浮世绘木刻版画 · 东方书脊长卷（2.35:1 专属）",
+      "tone": "dark-art",
+      "defaultArt": "assets/wechat_art/W3_woodblock_lantern.jpg",
+      "palette603010": { "60": "#10201A", "30": "#F2E9D8", "10": "#F49757" },
+      "fonts": { "display": "DMSerifDisplay", "cn": "HuiwenMincho", "spine": "HarmonyOSSansSC (vertical-rl)" },
+      "artDirection": "川濑巴水风和纸木刻版画（无真人），左侧竖排书脊 + 汇文明朝大字，右侧石阶与暖灯茶亭长卷延展",
+      "bestFor": "长期主义、心流、独处随笔、东方人文"
+    },
+    "W4": {
+      "slug": "bauhaus-prism",
+      "name": "包豪斯光学概念静物 · 工业美学流（2.35:1 专属）",
+      "tone": "dark-art",
+      "defaultArt": "assets/wechat_art/W4_bauhaus_prism.jpg",
+      "palette603010": { "60": "#080E1A", "30": "#F4F5F7", "10": "#C6F432" },
+      "fonts": { "ghost": "BebasNeue", "cn": "AlimamaShuHeiTi", "latin": "InterTight", "sub": "HarmonyOSSansSC" },
+      "artDirection": "Wallpaper* 工业雕塑静物摄影（无真人），左上方镂空巨字 + 数黑荧光块，右下方发光玻璃棱镜与玄武岩矩阵",
+      "bestFor": "AI 系统、工具方法论、一人公司、硬核效率"
+    }
+  }
+}

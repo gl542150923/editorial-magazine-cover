@@ -1,0 +1,13 @@
+# Dependencies & OS noise
+node_modules/
+.DS_Store
+*.log
+
+# Private user identity reference portraits (NEVER commit personal ID/reference photos)
+assets/identity/*
+!assets/identity/README.md
+
+# Auto-generated temporary cutouts, HTML drafts, and rendered cover outputs
+assets/cutouts/auto_*
+drafts/
+output/
