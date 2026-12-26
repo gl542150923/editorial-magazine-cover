@@ -1,16 +1,11 @@
 {
   "name": "editorial-magazine-cover",
-  "version": "4.0.0",
+  "version": "5.0.0",
   "type": "module",
-  "description": "Minimalist Editorial & Cinema Cover Generator Skill (v4.0): 12 Cinema/Art Masters + 8 Less-Is-More High-CTR Layouts calibrated to viral Xiaohongshu & Douyin covers, strictly 3 formats (3:4, 4:3, 2.35:1), local commercial-free fonts & Apple Vision cutouts.",
+  "description": "21 Viral Xiaohongshu & Douyin Cover Templates powered by Nano Banana 3 (12 Integrated AI Visual Covers A01-A12 + 9 Candid Handwritten/Scrapbook Vlog Covers B01-B09). Zero HTML rendering bloat.",
   "license": "MIT",
   "scripts": {
-    "list": "node scripts/cover.mjs --list && echo '' && node scripts/compose.mjs --list",
-    "cover": "node scripts/cover.mjs",
-    "compose": "node scripts/compose.mjs",
-    "render": "node scripts/render.mjs"
-  },
-  "dependencies": {
-    "playwright-core": "^1.52.0"
+    "list": "node scripts/prompt.mjs --list",
+    "prompt": "node scripts/prompt.mjs"
   }
 }

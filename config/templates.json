@@ -1,0 +1,198 @@
+{
+  "version": "5.0.0",
+  "engine": "nano-banana-3",
+  "description": "21 Viral Xiaohongshu & Douyin Cover Templates for Nano Banana 3 (12 Integrated AI/Tech Visual Templates A01-A12 + 9 Candid Handwritten/Scrapbook Vlog Templates B01-B09). Zero legacy magazine/cinema styles.",
+  "supportedRatios": ["3:4", "4:3", "2.35:1"],
+  "defaultRatio": "3:4",
+  "templates": [
+    {
+      "id": "A01",
+      "group": "A · 一体化视觉封面",
+      "name": "干净冷灰影棚 × 悬浮数据卡与双图标",
+      "bestFor": "AI 工具评测、理财/效率收益实测、数据结果展示",
+      "refImage": "assets/templates/A01.jpg",
+      "slots": ["headline", "sub", "cardMetric"],
+      "promptTemplate": "Recreate the exact clean cool-gray studio portrait composition, floating UI data chart card on the upper right, two floating rounded-square app icons on the upper left, and giant bold white bottom Chinese headline with crisp subtle dark edge shadow of the second reference image, while replacing the person with the exact person from the first reference image (keep exact facial features, glasses if worn, natural skin texture, wearing a clean casual white crewneck t-shirt with a confident approachable smile). Top-right floating clean white glass UI card showing a rising green trend chart and \"{cardMetric}\". Top-left two sleek glowing app icons with \"{sub}\". Bottom foreground oversized bold white Chinese title reading \"{headline}\". Do NOT include any yellow corner badge like \"01\". Crisp commercial Xiaohongshu/Douyin cover photography, zero misspelled Chinese characters."
+    },
+    {
+      "id": "A02",
+      "group": "A · 一体化视觉封面",
+      "name": "蓝天广角户外大片 × 顶部蓝红大字 + 底部巨型前景景深字",
+      "bestFor": "人生突破、大型企划、户外成长故事、系列总结",
+      "refImage": "assets/templates/A02.jpg",
+      "slots": ["line1", "line2", "bottomBig"],
+      "promptTemplate": "Recreate the exact bright blue-sky golden-field wide outdoor photography, joyful open-arms pose, crisp bold top two-line Chinese headline (top line white, second line vivid red-orange), and giant pale-cream serif display lettering tucked behind foreground wheat/grass at the bottom of the second reference image, while replacing the person with the exact person from the first reference image wearing a warm caramel outdoor jacket. Top centered bold Chinese text: line 1 in crisp white \"{line1}\", line 2 in vivid red-orange \"{line2}\". Bottom full-width giant serif text reading \"{bottomBig}\" naturally layered behind foreground natural elements. Do NOT include any yellow corner badge like \"02\". Vibrant sunlit clarity, zero misspelled Chinese."
+    },
+    {
+      "id": "A03",
+      "group": "A · 一体化视觉封面",
+      "name": "暗红电影群像海报 × 大乱斗对比",
+      "bestFor": "多模型横评（GPT vs Claude vs Gemini）、行业盘点、产品大乱斗",
+      "refImage": "assets/templates/A03.jpg",
+      "slots": ["line1", "line2", "castNote"],
+      "promptTemplate": "Recreate the exact dramatic dark-crimson cinematic ensemble movie poster composition of the second reference image, with the exact person from the first reference image prominently centered in sharp studio lighting, surrounded by dramatic side-profile portraits of tech figures/competitors ({castNote}) layered symmetrically below and beside them. Top centered giant bold white cinematic title: smaller line 1 \"{line1}\", massive bold line 2 \"{line2}\". Dramatic warm rim lighting, deep dark-red theatrical backdrop. Do NOT include any yellow corner badge like \"03\". Zero misspelled Chinese characters."
+    },
+    {
+      "id": "A04",
+      "group": "A · 一体化视觉封面",
+      "name": "上下双屏 AB 对比分镜 × 左下白边惊讶小反应窗",
+      "bestFor": "新旧版本横评、AI 效果前后对比、实测打假",
+      "refImage": "assets/templates/A04.jpg",
+      "slots": ["line1", "line2", "bottomHook"],
+      "promptTemplate": "Recreate the exact dramatic split-screen top-and-bottom comparison layout of the second reference image, showing two contrasting cinematic comparison frames stacked vertically, with a crisp white-outlined reaction cutout of the exact person from the first reference image in the lower-left looking surprised and expressive. Upper-left diagonal bold headline: top line crisp white \"{line1}\", second line vivid yellow \"{line2}\". Lower-right crisp yellow two-line hook text reading \"{bottomHook}\". Do NOT include any yellow corner badge like \"04\". Sharp high-contrast comparison cover, zero misspelled Chinese."
+    },
+    {
+      "id": "A05",
+      "group": "A · 一体化视觉封面",
+      "name": "俯拍抱笔记本 × 3D 发光 AI 工具图标环绕",
+      "bestFor": "AI 工具合集、自动化工作流、提效神器推荐",
+      "refImage": "assets/templates/A05.jpg",
+      "slots": ["line1", "line2"],
+      "promptTemplate": "Recreate the exact high-angle overhead photography, glowing floating 3D rounded-square AI app icons ring, and bold two-line white-and-yellow top Chinese typography with playful yellow burst lines of the second reference image, while replacing the person with the exact person from the first reference image wearing a clean casual off-white crewneck sweatshirt, looking up at the camera with an excited energetic smile while holding a sleek silver MacBook over a warm desk with notebook and coffee cup. Top against deep navy-blue background: bold white line 1 \"{line1}\", vivid yellow line 2 \"{line2}\". Do NOT include any yellow corner badge like \"05\". Ultra-sharp viral cover photography, zero misspelled Chinese."
+    },
+    {
+      "id": "A06",
+      "group": "A · 一体化视觉封面",
+      "name": "暗调高定影棚托腮 × 两侧悬浮作品海报 + 亮橘大字",
+      "bestFor": "深度案例拆解、AI 做视频/做产品全流程公开",
+      "refImage": "assets/templates/A06.jpg",
+      "slots": ["kicker", "line1", "line2", "footer"],
+      "promptTemplate": "Recreate the exact moody dark studio lighting, relaxed chin-resting portrait pose, two tilted floating showcase artwork/poster cards flanking left and right, and ultra-bold white-and-orange top headline hierarchy of the second reference image, while replacing the person with the exact person from the first reference image wearing a clean light crewneck top. Top small subtle white line \"{kicker}\", huge crisp white line 1 \"{line1}\", massive bold vivid orange line 2 \"{line2}\", bottom subtle line \"{footer}\". Do NOT include any yellow corner badge like \"06\". Rich cinematic contrast, zero misspelled Chinese."
+    },
+    {
+      "id": "A07",
+      "group": "A · 一体化视觉封面",
+      "name": "手持麦克风讲解 × 左右手机案例卡片 + 黑底标签",
+      "bestFor": "干货教学、热点拆解、方法论保姆级教程",
+      "refImage": "assets/templates/A07.jpg",
+      "slots": ["line1", "tagLeft", "tagRight", "bottomLine"],
+      "promptTemplate": "Recreate the exact energetic tutorial cover composition of the second reference image: dark charcoal studio background, the exact person from the first reference image centered holding a compact wireless microphone while gesturing enthusiastically, flanked by two tilted smartphone preview cards on the left and right with clean black-background white/yellow sticker tags (\"{tagLeft}\" and \"{tagRight}\"). Top tilted ultra-bold white headline \"{line1}\" with playful sketch lines, bottom bold light-blue-and-white headline \"{bottomLine}\". Do NOT include any yellow corner badge like \"07\". Crisp legible Chinese, zero typos."
+    },
+    {
+      "id": "A08",
+      "group": "A · 一体化视觉封面",
+      "name": "暖棕书房 × 景深大字压头后 + 双手指胸前软件界面",
+      "bestFor": "知识库搭建、Obsidian/Notion/AI Agent 界面实操演示",
+      "refImage": "assets/templates/A08.jpg",
+      "slots": ["topWord", "tagLeft", "tagRight", "uiTopic"],
+      "promptTemplate": "Recreate the exact warm dark-brown studio composition of the second reference image: oversized retro serif word \"{topWord}\" across the top naturally tucked behind the head of the exact person from the first reference image (depth occlusion), who wears a clean light casual top and points both index fingers downward toward a large crisp floating software UI window ({uiTopic}) held at chest level. Add two neat dark hand-drawn label pills with white curved arrows pointing in: left \"{tagLeft}\", right \"{tagRight}\". Do NOT include any yellow corner badge like \"08\". Sharp clean UI and crisp Chinese text, zero typos."
+    },
+    {
+      "id": "A09",
+      "group": "A · 一体化视觉封面",
+      "name": "超现实脑洞拼贴 × 视觉奇观 + 黄黑粗斜字",
+      "bestFor": "AI 创意短片、AI 视觉脑洞、0 基础上手教程",
+      "refImage": "assets/templates/A09.jpg",
+      "slots": ["line1", "line2", "pill"],
+      "promptTemplate": "Recreate the exact surreal imaginative multi-layer creative collage composition of the second reference image (dreamy sky clouds above, lush creative scene in the middle, vivid close-up foreground with the exact person from the first reference image looking curious and delighted). Top-left bold tilted bright-yellow Chinese text with crisp dark outline: \"{line1}\" and \"{line2}\". Mid-left tilted red capsule tag reading \"{pill}\". Do NOT include any yellow corner badge like \"09\" or bottom watermark text. Vibrant imaginative cover, zero misspelled Chinese."
+    },
+    {
+      "id": "A10",
+      "group": "A · 一体化视觉封面",
+      "name": "蓝白手撕纸拼贴手账 × 白边贴纸人物 + 手绘涂鸦",
+      "bestFor": "方法论精简法、一人公司干货、小红书高收藏笔记",
+      "refImage": "assets/templates/A10.jpg",
+      "slots": ["topBanner", "giantMid", "rightLine1", "rightLine2"],
+      "promptTemplate": "Recreate the exact tactile torn-paper scrapbook collage aesthetic, white-outlined sticker portrait cutout, black-ink hand-drawn doodle icons (lightbulb with arrow, stars, burst lines, laptop sketch), and tilted color-block typography of the second reference image, while replacing the person with the exact person from the first reference image wearing a clean white t-shirt, resting chin thoughtfully with a relaxed confident smile at lower left. Top-left tilted royal-blue torn paper strip with bold white text \"{topBanner}\", center-right giant bold black text \"{giantMid}\" on a pale mint-green torn strip, right royal-blue torn block with bold white two-line text \"{rightLine1}\" and \"{rightLine2}\". Do NOT include any yellow corner badge like \"10\". Authentic paper texture, zero misspelled Chinese."
+    },
+    {
+      "id": "A11",
+      "group": "A · 一体化视觉封面",
+      "name": "软件时间轴桌面窗 × 立体漫画粗描边大字",
+      "bestFor": "AI 自动化剪辑、一键生成工具、解放双手类实测",
+      "refImage": "assets/templates/A11.jpg",
+      "slots": ["line1", "line2"],
+      "promptTemplate": "Recreate the exact bright playful desktop editing software interface collage of the second reference image: clean light grid backdrop, colorful multi-track video editing timeline window across the lower half with the exact person from the first reference image relaxing comfortably with chin resting in hands inside the central video preview monitor. Across the top, massive comic-style bold Chinese headline with thick crisp black outline and subtle drop shadow: top line pure white \"{line1}\", second line vibrant magenta-pink \"{line2}\", surrounded by tiny hand-drawn sparkle stars and clapperboard doodle. Do NOT include any yellow corner badge like \"11\". Ultra-crisp legible Chinese, zero typos."
+    },
+    {
+      "id": "A12",
+      "group": "A · 一体化视觉封面",
+      "name": "暖光书桌前景笔记本 × 悬浮品牌图标 + 跨界白红大字",
+      "bestFor": "开源神器速通、GitHub/代码工具入门、桌面实操教学",
+      "refImage": "assets/templates/A12.jpg",
+      "slots": ["brandWord", "cnAction", "screenTopic"],
+      "promptTemplate": "Recreate the exact cozy warm-lit desk scene of the second reference image: an open silver laptop centered in the lower foreground displaying a crisp clean interface ({screenTopic}), with the exact person from the first reference image leaning comfortably behind the laptop screen resting chin on hand with a warm friendly smile. Upper-left floating glossy dark icon matching {brandWord}. Spanning cleanly across the laptop lid edge: huge bold white word \"{brandWord}\" with crisp dark outline, paired at right with bold vivid rose-pink Chinese text \"{cnAction}\". Do NOT include any yellow corner badge like \"12\". Sharp photorealistic desk lighting, zero misspelled Chinese."
+    },
+    {
+      "id": "B01",
+      "group": "B · 活人感手写涂鸦 Vlog",
+      "name": "暖黄室内生活抓拍 × 顶部白色随性手写 + 亮黄单数字",
+      "bestFor": "日常记录、极简 3 分钟技巧、温暖个人故事",
+      "refImage": "assets/templates/B01.jpg",
+      "slots": ["line1", "line2", "numHighlight", "unitText"],
+      "promptTemplate": "Recreate the exact warm tungsten indoor candid lifestyle photography, relaxed seated pose, and casual tilted white handwritten Chinese brush typography with a single vivid bright-yellow oversized handwritten number and tiny yellow burst doodle lines of the second reference image, while replacing the person with the exact person from the first reference image wearing a clean dark casual hoodie in a cozy home study/living room holding a notebook or everyday object naturally. Top tilted casual white handwritten Chinese lines reading \"{line1}\", \"{line2}\", and \"{unitText}\" featuring the highlighted bright yellow numeral \"{numHighlight}\" with small yellow accent dashes. Authentic candid warmth, crisp legible Chinese handwriting."
+    },
+    {
+      "id": "B02",
+      "group": "B · 活人感手写涂鸦 Vlog",
+      "name": "晴朗户外日光 × 蓝天大白手写字 + 手绘亮黄波浪下划线",
+      "bestFor": "个人成长感悟、松弛感生活、户外复盘",
+      "refImage": "assets/templates/B02.jpg",
+      "slots": ["line1", "line2", "line3"],
+      "promptTemplate": "Recreate the exact bright sunlit outdoor lifestyle photography under clear blue sky and lush greenery, with lively casual white handwritten brush Chinese typography across the upper left and a playful hand-drawn bright yellow wavy underline of the second reference image, while replacing the person with the exact person from the first reference image wearing relaxed casual daylight clothing, smiling naturally in warm sunlight. Upper-left expressive tilted white handwritten brush text reading \"{line1}\", \"{line2}\", and \"{line3}\" accented with a bold hand-drawn bright-yellow wavy brush underline. Clean sunlit clarity, zero misspelled Chinese."
+    },
+    {
+      "id": "B03",
+      "group": "B · 活人感手写涂鸦 Vlog",
+      "name": "高饱和晴空广角 × 顶部亮洋红粗字 + 底部荧光绿手写",
+      "bestFor": "户外出行、效率剪辑技巧、高反差视觉吸睛",
+      "refImage": "assets/templates/B03.jpg",
+      "slots": ["topBig", "hash1", "hash2", "botLine1", "botLine2"],
+      "promptTemplate": "Recreate the exact vibrant high-contrast outdoor scenic portrait composition of the second reference image: bright clear sky at top, the exact person from the first reference image looking confidently toward the horizon in casual outdoor jacket. Across the top sky, huge ultra-bold vivid magenta-pink rounded Chinese headline \"{topBig}\" with two small magenta pill tags \"{hash1}\" and \"{hash2}\". Across the lower foreground, playful bright lime-green and white handwritten brush text \"{botLine1}\" and \"{botLine2}\" plus a small hand-drawn yellow doodle sun. Zero misspelled Chinese characters."
+    },
+    {
+      "id": "B04",
+      "group": "B · 活人感手写涂鸦 Vlog",
+      "name": "广角随手拍 × 手撕白纸条贴红橙手写字 + 简笔涂鸦",
+      "bestFor": "独处思考、户外旅拍、真实经历分享",
+      "refImage": "assets/templates/B04.jpg",
+      "slots": ["strip1", "strip2", "strip3", "bottomTag"],
+      "promptTemplate": "Recreate the exact dynamic wide-angle candid outdoor portrait with jagged white hand-torn paper strips holding bold red-orange handwritten Chinese text and playful white/yellow line doodles of the second reference image, while replacing the person with the exact person from the first reference image smiling naturally outdoors in casual gear. Jagged torn white paper strips pasted at slight angles reading bold vivid red-orange handwritten text: \"{strip1}\", \"{strip2}\", and \"{strip3}\". Bottom-left bold orange-and-blue sticker text \"{bottomTag}\". Crisp paper edges and legible Chinese."
+    },
+    {
+      "id": "B05",
+      "group": "B · 活人感手写涂鸦 Vlog",
+      "name": "极净浅白底大特写 × 墨绿超大年龄手写 + 右侧竖排白边毛笔",
+      "bestFor": "36 岁自我宣言、年龄焦虑反击、高记忆点个人 IP 置顶",
+      "refImage": "assets/templates/B05.jpg",
+      "slots": ["ageNum", "verticalLine", "smallNote"],
+      "promptTemplate": "Recreate the exact bright clean off-white studio close-up composition, oversized chunky dark forest-green handwritten brush numbers at upper left, bold vertical black calligraphic Chinese text with crisp white sticker border down the right side, and minimal yellow hand-drawn star/dash doodles of the second reference image, while replacing the person with the exact person from the first reference image wearing a textured dark forest-green knit sweater with a natural, lively, confident smiling expression (natural grounded gesture such as adjusting glasses or relaxed smile suited to a 36-year-old man, avoiding overly girly pink hearts). Upper-left giant forest-green brush text \"{ageNum}\", right vertical white-outlined black calligraphy \"{verticalLine}\", lower-left small black handwritten note \"{smallNote}\". Do NOT include any play triangle icon or outer frame lines. Crisp legible Chinese."
+    },
+    {
+      "id": "B06",
+      "group": "B · 活人感手写涂鸦 Vlog",
+      "name": "暗暖深夜书房 × 暖黄气泡便签 + 左侧竖排白黄手写 + 问号箭头",
+      "bestFor": "晚间 1 小时实操、新手避坑答疑、工具怎么选",
+      "refImage": "assets/templates/B06.jpg",
+      "slots": ["stickyTop", "stickyBot", "leftVertical"],
+      "promptTemplate": "Recreate the exact warm moody late-night indoor study photography, hand-drawn warm-yellow sticky-note speech bubble, alternating bright-yellow and crisp-white vertical handwritten brush Chinese text down the left edge, and playful hand-drawn white/yellow question marks and curved yellow arrow of the second reference image, while replacing the person with the exact person from the first reference image wearing a dark knit cardigan with white headphones resting around his neck, holding a pen and notebook with a natural thoughtful upward gaze. Upper-left-center warm-yellow hand-drawn sticky note bubble reading \"{stickyTop}\" in dark ink and \"{stickyBot}\" in warm orange. Down the left edge, lively casual handwritten Chinese alternating yellow and white reading \"{leftVertical}\". Do NOT include any blue border stripe. Crisp legible Chinese."
+    },
+    {
+      "id": "B07",
+      "group": "B · 活人感手写涂鸦 Vlog",
+      "name": "真实明亮空间 × 前景白边竖大拇指贴纸 + 顶部亮黄小涂鸦",
+      "bestFor": "居家/桌面改造、零门槛保姆级好物/环境分享（可不露脸！）",
+      "refImage": "assets/templates/B07.jpg",
+      "slots": ["topLine", "botLine1", "botLine2", "sceneDesc"],
+      "promptTemplate": "Recreate the exact bright natural-light interior photography with a crisp white-outlined foreground thumbs-up hand sticker on the lower right, clean casual white top handwritten title flanked by bright yellow doodle dashes, and bold white-outlined dark handwritten bottom-left title of the second reference image. Show a clean tasteful real-life scene ({sceneDesc}) with a realistic foreground hand giving a thumbs-up outlined in crisp white sticker stroke. Top centered white handwritten title \"{topLine}\" with small yellow accent dashes; lower-left bold dark handwritten title with crisp white outline reading \"{botLine1}\" and \"{botLine2}\". Do NOT include any watermark text. Crisp legible Chinese."
+    },
+    {
+      "id": "B08",
+      "group": "B · 活人感手写涂鸦 Vlog",
+      "name": "暖黄灯光松弛居家抱电脑 × 左上白手写 + 亮粉手绘小气泡",
+      "bestFor": "反内耗、反拖延、下班自由安排、松弛感工作流",
+      "refImage": "assets/templates/B08.jpg",
+      "slots": ["line1", "line2", "line3", "bubbleWord"],
+      "promptTemplate": "Recreate the exact cozy warm-lit evening indoor relaxation scene of the second reference image: the exact person from the first reference image wearing comfortable dark loungewear sitting relaxed with a laptop on their lap, stretching arms freely with a peaceful happy smile under warm bedside/desk lamp light. Upper-left casual white handwritten brush Chinese text in three staggered lines: \"{line1}\", \"{line2}\", \"{line3}\", paired with a small bright magenta-pink hand-drawn speech bubble reading \"{bubbleWord}\" in white. Warm cinematic home ambiance, crisp legible Chinese."
+    },
+    {
+      "id": "B09",
+      "group": "B · 活人感手写涂鸦 Vlog",
+      "name": "暖白墙书架实景 × 人物背后荧光黄手绘轮廓线 + 右上红字错落手写",
+      "bestFor": "深度热爱、书房思考、个人精神出口与情绪共鸣",
+      "refImage": "assets/templates/B09.jpg",
+      "slots": ["bigWord", "subLine1", "subLine2"],
+      "promptTemplate": "Recreate the exact editorial home-study corner portrait of the second reference image: textured off-white wall on the right, authentic bookshelf/vinyl/desk gear on the left, the exact person from the first reference image sitting thoughtfully holding a notebook and pen, framed by a lively loose hand-drawn bright-yellow highlighter outline tracing around their silhouette. On the clean off-white upper-right wall space, render bold vivid crimson-red handwritten Chinese typography with one oversized hero word \"{bigWord}\" flanked by staggered medium handwritten lines \"{subLine1}\" and \"{subLine2}\" plus tiny yellow doodle accents. Authentic tactile warmth, zero misspelled Chinese."
+    }
+  ]
+}
