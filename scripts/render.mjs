@@ -123,6 +123,10 @@ async function main() {
               })
         )
       );
+      if (typeof window.__autoFit === "function") {
+        await window.__autoFit();
+        await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+      }
       return Array.from(document.fonts)
         .filter((f) => f.status === "loaded")
         .map((f) => `${f.family} (${f.weight} ${f.style})`);

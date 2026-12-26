@@ -1,0 +1,168 @@
+{
+  "version": "4.0.0",
+  "description": "Minimalist High-CTR Composable Cover Library (v4.0): 8 ultra-clean layouts calibrated to viral Xiaohongshu & Douyin covers. Zero fake SVG backgrounds, zero neon gradients, zero heavy shadows, max 1 accent color & <=2 Chinese fonts per cover.",
+  "rules": {
+    "maxChineseFontsPerCover": 2,
+    "maxAccentColorsPerCover": 1,
+    "allowedRatios": ["3:4", "4:3", "2.35:1"]
+  },
+  "accents": {
+    "hermes-orange": { "name": "爱马仕橘", "hex": "#EB5B28" },
+    "vermilion": { "name": "展览朱砂红", "hex": "#D93326" },
+    "klein-blue": { "name": "克莱因宝蓝", "hex": "#0B35C6" },
+    "warm-gold": { "name": "电影暖金", "hex": "#F4B83A" },
+    "acid-lime": { "name": "酸橙荧光", "hex": "#C6F432" },
+    "coral": { "name": "珊瑚烈橘", "hex": "#FF6B5B" }
+  },
+  "backgrounds": [
+    {
+      "id": "art-lighthouse",
+      "type": "art",
+      "tone": "dark",
+      "name": "厚涂油画孤光灯塔（无真人）",
+      "path": "assets/wechat_art/W1_oil_lighthouse.jpg",
+      "objectPosition": "60% 58%"
+    },
+    {
+      "id": "art-doorway",
+      "type": "art",
+      "tone": "light",
+      "name": "超现实晨光拱门建筑（无真人）",
+      "path": "assets/wechat_art/W2_surreal_doorway.jpg",
+      "objectPosition": "62% 54%"
+    },
+    {
+      "id": "art-woodblock",
+      "type": "art",
+      "tone": "dark",
+      "name": "现代浮世绘雨夜茶亭（无真人）",
+      "path": "assets/wechat_art/W3_woodblock_lantern.jpg",
+      "objectPosition": "72% 60%"
+    },
+    {
+      "id": "art-prism",
+      "type": "art",
+      "tone": "dark",
+      "name": "包豪斯发光棱镜静物（无真人）",
+      "path": "assets/wechat_art/W4_bauhaus_prism.jpg",
+      "objectPosition": "56% 64%"
+    },
+    {
+      "id": "portrait-daylight",
+      "type": "portrait",
+      "tone": "light",
+      "name": "暖纸晨光真人",
+      "path": "assets/demo_portraits/L1_warm_daylight.jpg",
+      "objectPosition": "52% 24%"
+    },
+    {
+      "id": "portrait-cream-cutout",
+      "type": "portrait",
+      "tone": "light",
+      "name": "奶油日光真人（含Apple Vision发丝抠图）",
+      "path": "assets/demo_portraits/L2_cream_cobalt.jpg",
+      "cutout": "assets/cutouts/L2_cream_cobalt_cutout.png",
+      "objectPosition": "50% 18%"
+    },
+    {
+      "id": "portrait-nordic",
+      "type": "portrait",
+      "tone": "light",
+      "name": "北欧银白美术馆真人",
+      "path": "assets/demo_portraits/L3_nordic_concrete.jpg",
+      "objectPosition": "50% 28%"
+    },
+    {
+      "id": "portrait-midnight-cutout",
+      "type": "portrait",
+      "tone": "dark",
+      "name": "午夜雨窗真人（含Apple Vision发丝抠图）",
+      "path": "assets/demo_portraits/D1_midnight_lime.jpg",
+      "cutout": "assets/cutouts/D1_midnight_lime_cutout.png",
+      "objectPosition": "50% 20%"
+    },
+    {
+      "id": "portrait-cobalt-cutout",
+      "type": "portrait",
+      "tone": "dark",
+      "name": "克莱因走廊真人（含Apple Vision发丝抠图）",
+      "path": "assets/demo_portraits/D4_cobalt_corridor.jpg",
+      "cutout": "assets/cutouts/D4_cobalt_corridor_cutout.png",
+      "objectPosition": "50% 22%"
+    },
+    {
+      "id": "portrait-profile",
+      "type": "portrait",
+      "tone": "dark",
+      "name": "百叶窗明暗侧颜真人",
+      "path": "assets/demo_portraits/D5_amber_noir.jpg",
+      "objectPosition": "64% 30%"
+    }
+  ],
+  "layouts": {
+    "M1": {
+      "alias": "bw-orange",
+      "name": "莱卡黑白肖像 × 唯一纯色纵排穿插（小红书万赞 IP 标杆）",
+      "tone": "light",
+      "defaultAccent": "hermes-orange",
+      "defaultBg": "portrait-cream-cutout",
+      "supportsNoPerson": false
+    },
+    "M2": {
+      "alias": "charcoal-red",
+      "name": "深炭黑细粗反差 × 唯一纯色方印 × 黑白风景（无真人极简天花板）",
+      "tone": "dark",
+      "defaultAccent": "vermilion",
+      "defaultBg": "art-lighthouse",
+      "supportsNoPerson": true
+    },
+    "M3": {
+      "alias": "white-brush",
+      "name": "暖白棉纸 × 黑红大毛笔真景深压字 × 竖排黑印（小红书高点击标杆）",
+      "tone": "light",
+      "defaultAccent": "vermilion",
+      "defaultBg": "portrait-cream-cutout",
+      "supportsNoPerson": false
+    },
+    "M4": {
+      "alias": "cobalt-gallery",
+      "name": "纯白极简留白 × 克莱因宝蓝汇文明朝 × 艺术画框（无真人画廊标杆）",
+      "tone": "light",
+      "defaultAccent": "klein-blue",
+      "defaultBg": "art-doorway",
+      "supportsNoPerson": true
+    },
+    "M5": {
+      "alias": "cream-feather",
+      "name": "暖米白柔羽顶栏 × 倒三角极净粗宋（人/景通用浅色标杆）",
+      "tone": "light",
+      "defaultAccent": "vermilion",
+      "defaultBg": "portrait-daylight",
+      "supportsNoPerson": true
+    },
+    "M6": {
+      "alias": "douyin-minimal",
+      "name": "抖音暗调虚焦 × 正中极简 3 行大白字（抖音主页黑底网格王炸）",
+      "tone": "dark",
+      "defaultAccent": "acid-lime",
+      "defaultBg": "art-prism",
+      "supportsNoPerson": true
+    },
+    "M7": {
+      "alias": "corner-frame",
+      "name": "四角咬合 4 巨字 × 居中主体零挡脸（人/物通用强构图）",
+      "tone": "dark",
+      "defaultAccent": "warm-gold",
+      "defaultBg": "portrait-cobalt-cutout",
+      "supportsNoPerson": true
+    },
+    "M8": {
+      "alias": "serif-split",
+      "name": "上黑底粗宋提问 × 下左竖排巨字右实景（无真人电影大片）",
+      "tone": "dark",
+      "defaultAccent": "coral",
+      "defaultBg": "art-woodblock",
+      "supportsNoPerson": true
+    }
+  }
+}

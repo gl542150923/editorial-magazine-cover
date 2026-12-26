@@ -1,12 +1,13 @@
 {
   "name": "editorial-magazine-cover",
-  "version": "3.2.0",
+  "version": "4.0.0",
   "type": "module",
-  "description": "Dual-track editorial cinema & museum-grade magazine cover generator skill (12 locked masters × 3 formats: 3:4, 4:3, 2.35:1) with local commercial-free fonts and Apple Vision depth-sandwich cutouts.",
+  "description": "Minimalist Editorial & Cinema Cover Generator Skill (v4.0): 12 Cinema/Art Masters + 8 Less-Is-More High-CTR Layouts calibrated to viral Xiaohongshu & Douyin covers, strictly 3 formats (3:4, 4:3, 2.35:1), local commercial-free fonts & Apple Vision cutouts.",
   "license": "MIT",
   "scripts": {
-    "list": "node scripts/cover.mjs --list",
+    "list": "node scripts/cover.mjs --list && echo '' && node scripts/compose.mjs --list",
     "cover": "node scripts/cover.mjs",
+    "compose": "node scripts/compose.mjs",
     "render": "node scripts/render.mjs"
   },
   "dependencies": {

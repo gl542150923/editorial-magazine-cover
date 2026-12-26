@@ -128,3 +128,30 @@
   font-style: normal;
   font-display: block;
 }
+
+/* 爆款斜体人文艺术黑体（得意黑 Smiley Sans Oblique · SIL OFL 1.1） */
+@font-face {
+  font-family: "SmileySans";
+  src: url("./SmileySans-Oblique.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+/* 雄浑毛笔艺术大字（马善政毛笔楷书 Ma Shan Zheng · SIL OFL 1.1） */
+@font-face {
+  font-family: "MaShanZheng";
+  src: url("./MaShanZheng-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+/* 时尚杂志刀锋衬线体（站酷小薇 LOGO 体 ZCOOL XiaoWei · SIL OFL 1.1） */
+@font-face {
+  font-family: "ZCOOLXiaoWei";
+  src: url("./ZCOOLXiaoWei-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
