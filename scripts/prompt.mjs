@@ -26,6 +26,7 @@ function parseArgs(argv) {
     else if (a === "--id" || a === "-t") opts.id = argv[++i];
     else if (a === "--face") opts.face = argv[++i];
     else if (a === "--ratio" || a === "-r") opts.ratio = argv[++i];
+    else if (a === "--palette" || a === "-p") opts.palette = argv[++i];
     else if (a.startsWith("--")) {
       opts.slots[a.slice(2)] = argv[++i];
     }
@@ -60,6 +61,12 @@ function main() {
       console.log(`  - ${t.id}  ${t.name}`);
       console.log(`         适用: ${t.bestFor} | 槽位: ${t.slots.join(", ")}`);
     }
+    if (cfg.palettes) {
+      console.log("\n[可选配色预设 --palette <key>]");
+      for (const [k, p] of Object.entries(cfg.palettes)) {
+        console.log(`  - ${k.padEnd(7)} ${p.name}`);
+      }
+    }
     return;
   }
 
@@ -73,6 +80,9 @@ function main() {
   for (const slot of target.slots) {
     const val = opts.slots[slot] ?? `[${slot}]`;
     prompt = prompt.replaceAll(`{${slot}}`, val);
+  }
+  if (opts.palette && cfg.palettes?.[opts.palette]) {
+    prompt = `${prompt} ${cfg.palettes[opts.palette].promptOverride}`;
   }
 
   const facePath = findIdentityImage(opts.face);

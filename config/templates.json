@@ -1,9 +1,38 @@
 {
-  "version": "5.0.0",
+  "version": "5.2.0",
   "engine": "nano-banana-3",
   "description": "21 Viral Xiaohongshu & Douyin Cover Templates for Nano Banana 3 (12 Integrated AI/Tech Visual Templates A01-A12 + 9 Candid Handwritten/Scrapbook Vlog Templates B01-B09). Zero legacy magazine/cinema styles.",
   "supportedRatios": ["3:4", "4:3", "2.35:1"],
   "defaultRatio": "3:4",
+  "palettes": {
+    "gold": {
+      "name": "【主力首选 · 高频】暖瓷白 + A05 同款亮铬黄（#FFD60A，最耐看高点击）",
+      "primaryText": "#F7F4EE",
+      "accent": "#FFD60A",
+      "promptOverride": "Color palette override (primary masculine high-CTR): render main headline text in warm porcelain white (#F7F4EE) and hero action/emphasis words in bold punchy bright chrome yellow (#FFD60A, matching A05 crisp vibrant yellow) with subtle dark depth for readability; ZERO pink or magenta."
+    },
+    "orange": {
+      "name": "【中频辅色】暖瓷白 + 活力琥珀橘（#FF6B00，科技干货/暖光书房）",
+      "primaryText": "#F7F4EE",
+      "accent": "#FF6B00",
+      "secondary": "#2563EB",
+      "promptOverride": "Color palette override (clean masculine tech): warm porcelain white (#F7F4EE) main text paired with bold electric amber-orange (#FF6B00) accents; ZERO pink or magenta."
+    },
+    "lime": {
+      "name": "【低频点缀 · 适量少用】暖瓷白 + 冰川酸橙绿（#C6FF00，极客单点爆破）",
+      "primaryText": "#F7F4EE",
+      "accent": "#C6FF00",
+      "promptOverride": "Color palette override (restrained geek accent, use sparingly): render main headline text in warm porcelain white (#F7F4EE) and hero action/emphasis words in vivid glacier lime green (#C6FF00) with crisp dark outline or subtle dark shadow; ZERO pink or magenta."
+    },
+    "gta6": {
+      "name": "【户外大片】GTA 6 迈阿密暮色落日 + 暖瓷白 + 亮铬黄点缀",
+      "primaryText": "#F7F4EE",
+      "sunsetGradient": ["#FF9E2C", "#FF4D2A"],
+      "twilightBase": "#1E1B4B",
+      "accent": "#FFD60A",
+      "promptOverride": "Color palette override (GTA 6 Vice City twilight blockbuster): refined golden-amber twilight sunset horizon against deep slate-indigo sky, clean warm porcelain white (#F7F4EE) primary text, and bold bright chrome yellow (#FFD60A) action hook (ZERO cartoon outlines, ZERO hashtag pills, ZERO pink)."
+    }
+  },
   "templates": [
     {
       "id": "A01",
@@ -30,7 +59,7 @@
       "bestFor": "多模型横评（GPT vs Claude vs Gemini）、行业盘点、产品大乱斗",
       "refImage": "assets/templates/A03.jpg",
       "slots": ["line1", "line2", "castNote"],
-      "promptTemplate": "Recreate the exact dramatic dark-crimson cinematic ensemble movie poster composition of the second reference image, with the exact person from the first reference image prominently centered in sharp studio lighting, surrounded by dramatic side-profile portraits of tech figures/competitors ({castNote}) layered symmetrically below and beside them. Top centered giant bold white cinematic title: smaller line 1 \"{line1}\", massive bold line 2 \"{line2}\". Dramatic warm rim lighting, deep dark-red theatrical backdrop. Do NOT include any yellow corner badge like \"03\". Zero misspelled Chinese characters."
+      "promptTemplate": "Recreate the exact dramatic dark-crimson cinematic ensemble movie poster composition of the second reference image (deep theatrical dark-crimson and obsidian backdrop, dramatic warm rim lighting, layered symmetrical ensemble portraits), while replacing the central lead person with the exact person from the first reference image wearing a sleek dark charcoal crewneck over a matte black jacket. EXPRESSION ALIGNMENT: give them a calm, sharp, authoritative gaze looking directly into the camera (zero goofy grin). Surround them symmetrically on the left, right, and lower tiers with dramatic shadowed side-profile portraits ({castNote}) in moody cinematic lighting. Across the upper center, bold theatrical movie-poster Chinese typography: crisp upper line in bold punchy bright chrome yellow (#FFD60A) reading \"{line1}\", and massive ultra-bold distressed metallic lettering in warm porcelain white (#F7F4EE) reading \"{line2}\". Do NOT include any yellow corner badge like \"03\" or cute doodles. Zero misspelled Chinese."
     },
     {
       "id": "A04",
@@ -101,8 +130,8 @@
       "name": "软件时间轴桌面窗 × 立体漫画粗描边大字",
       "bestFor": "AI 自动化剪辑、一键生成工具、解放双手类实测",
       "refImage": "assets/templates/A11.jpg",
-      "slots": ["line1", "line2"],
-      "promptTemplate": "Recreate the exact bright playful desktop editing software interface collage of the second reference image: clean light grid backdrop, colorful multi-track video editing timeline window across the lower half with the exact person from the first reference image relaxing comfortably with chin resting in hands inside the central video preview monitor. Across the top, massive comic-style bold Chinese headline with thick crisp black outline and subtle drop shadow: top line pure white \"{line1}\", second line vibrant magenta-pink \"{line2}\", surrounded by tiny hand-drawn sparkle stars and clapperboard doodle. Do NOT include any yellow corner badge like \"11\". Ultra-crisp legible Chinese, zero typos."
+      "slots": ["line1", "line2", "btn1", "btn2", "btn3", "btn4", "btn5"],
+      "promptTemplate": "Recreate the exact bright playful desktop video editing software interface collage of the second reference image (STRICTLY replacing ALL pink and magenta colors with bold electric orange #FF6B00, cobalt blue #2563EB, and bright yellow accents for a clean masculine tech-creator look; ZERO pink or magenta anywhere): clean light grid backdrop, colorful orange/blue/yellow multi-track video editing timeline window across the lower half with the exact person from the first reference image relaxing comfortably with a relaxed confident smile inside the central video preview monitor, and every small thumbnail frame along the bottom video timeline also showing this same person. On the left sidebar inside the editor window, render 5 crisp legible yellow rounded checklist buttons with dark-navy check icons and exact clean Chinese text from top to bottom: \"{btn1}\", \"{btn2}\", \"{btn3}\", \"{btn4}\", \"{btn5}\" (zero garbled characters). Across the top, massive comic-style bold Chinese headline with thick crisp black outline and subtle drop shadow: top line pure white \"{line1}\", second line bold vivid electric orange \"{line2}\", surrounded by tiny clean yellow sparkle stars and a black-and-white clapperboard doodle (NO pink hearts, NO pink squiggles). Do NOT include any yellow corner badge like \"11\". Ultra-crisp legible Chinese, zero typos."
     },
     {
       "id": "A12",
@@ -111,7 +140,7 @@
       "bestFor": "开源神器速通、GitHub/代码工具入门、桌面实操教学",
       "refImage": "assets/templates/A12.jpg",
       "slots": ["brandWord", "cnAction", "screenTopic"],
-      "promptTemplate": "Recreate the exact cozy warm-lit desk scene of the second reference image: an open silver laptop centered in the lower foreground displaying a crisp clean interface ({screenTopic}), with the exact person from the first reference image leaning comfortably behind the laptop screen resting chin on hand with a warm friendly smile. Upper-left floating glossy dark icon matching {brandWord}. Spanning cleanly across the laptop lid edge: huge bold white word \"{brandWord}\" with crisp dark outline, paired at right with bold vivid rose-pink Chinese text \"{cnAction}\". Do NOT include any yellow corner badge like \"12\". Sharp photorealistic desk lighting, zero misspelled Chinese."
+      "promptTemplate": "Recreate the exact cozy warm-lit desk scene of the second reference image (STRICTLY replacing ALL pink/rose colors with bold vivid amber-orange #FF6B1A accents for a grounded masculine tech-creator look; ZERO pink anywhere): an open silver laptop centered in the lower foreground displaying a crisp clean interface ({screenTopic}), with the exact person from the first reference image leaning comfortably behind the laptop screen resting chin on hand with a warm friendly smile. Upper-left floating glossy dark icon matching {brandWord} with crisp warm-amber burst dashes. Spanning cleanly across the laptop lid edge: huge bold white word \"{brandWord}\" with crisp dark outline, paired at right with bold vivid amber-orange Chinese text \"{cnAction}\" with crisp dark outline and a warm-orange brush underline. Do NOT include any yellow corner badge like \"12\". Sharp photorealistic desk lighting, zero misspelled Chinese."
     },
     {
       "id": "B01",
@@ -134,29 +163,29 @@
     {
       "id": "B03",
       "group": "B · 活人感手写涂鸦 Vlog",
-      "name": "高饱和晴空广角 × 顶部亮洋红粗字 + 底部荧光绿手写",
-      "bestFor": "户外出行、效率剪辑技巧、高反差视觉吸睛",
+      "name": "暮色海岸电影大片 × 顶部暖瓷白粗字 + 底部亮铬黄手写（去萌无胶囊）",
+      "bestFor": "下班副业、个人突破、高质感户外电影封面",
       "refImage": "assets/templates/B03.jpg",
-      "slots": ["topBig", "hash1", "hash2", "botLine1", "botLine2"],
-      "promptTemplate": "Recreate the exact vibrant high-contrast outdoor scenic portrait composition of the second reference image: bright clear sky at top, the exact person from the first reference image looking confidently toward the horizon in casual outdoor jacket. Across the top sky, huge ultra-bold vivid magenta-pink rounded Chinese headline \"{topBig}\" with two small magenta pill tags \"{hash1}\" and \"{hash2}\". Across the lower foreground, playful bright lime-green and white handwritten brush text \"{botLine1}\" and \"{botLine2}\" plus a small hand-drawn yellow doodle sun. Zero misspelled Chinese characters."
+      "slots": ["topBig", "botLine1", "botLine2"],
+      "promptTemplate": "Create a sharp, mature cinematic outdoor cover photo inspired ONLY by the coastal cliff wide-angle framing of the second reference image, graded in a refined GTA 6 Miami twilight dusk palette (deep twilight slate-indigo sky blending into warm sunset amber horizon). STRICTLY REMOVE ALL cheap cartoon elements: ZERO rounded bubble fonts, ZERO thick black cartoon outlines, ZERO hashtag pill tags, ZERO cartoon sun doodles, ZERO exclamation marks, ZERO pink or neon cyan pills. Replace the person with the exact person from the first reference image wearing a dark matte charcoal technical jacket, looking steadily toward the horizon with a calm, focused, determined expression matching the headline mood. Across the clean upper dusk sky, render ultra-clean sharp heavy geometric sans-serif Chinese typography (NO thick outline, NO gradient) in warm porcelain white (#F7F4EE) reading \"{topBig}\". Across the lower-left foreground over darker rock shadows, render sharp bold editorial brushwork: line 1 in warm porcelain white (#F7F4EE) \"{botLine1}\", line 2 in bold punchy bright chrome yellow (#FFD60A) \"{botLine2}\". Zero typos."
     },
     {
       "id": "B04",
       "group": "B · 活人感手写涂鸦 Vlog",
-      "name": "广角随手拍 × 手撕白纸条贴红橙手写字 + 简笔涂鸦",
-      "bestFor": "独处思考、户外旅拍、真实经历分享",
+      "name": "成熟纪实户外 × 炭黑手撕纸条 + 酸橙绿单点收尾（去嫩去贴纸）",
+      "bestFor": "独处思考、深度复盘、成熟个人成长记录",
       "refImage": "assets/templates/B04.jpg",
-      "slots": ["strip1", "strip2", "strip3", "bottomTag"],
-      "promptTemplate": "Recreate the exact dynamic wide-angle candid outdoor portrait with jagged white hand-torn paper strips holding bold red-orange handwritten Chinese text and playful white/yellow line doodles of the second reference image, while replacing the person with the exact person from the first reference image smiling naturally outdoors in casual gear. Jagged torn white paper strips pasted at slight angles reading bold vivid red-orange handwritten text: \"{strip1}\", \"{strip2}\", and \"{strip3}\". Bottom-left bold orange-and-blue sticker text \"{bottomTag}\". Crisp paper edges and legible Chinese."
+      "slots": ["strip1", "strip2", "strip3", "strip4"],
+      "promptTemplate": "Create a mature documentary outdoor mountain portrait inspired ONLY by the wide-angle mountain composition and 4 stacked hand-torn paper strips of the second reference image, filling the ENTIRE 3:4 frame edge-to-edge (ZERO blue outer border). STRICTLY REMOVE ALL juvenile/cute elements and candy colors: ZERO bright orange-red text, ZERO colorful bottom-left sticker badges, ZERO yellow squiggles, ZERO location pins, ZERO doodle mountains, ZERO red dots. Replace the person with the exact person from the first reference image wearing a matte dark charcoal outdoor jacket, with a calm, composed, grounded expression matching the headline mood (NOT an overly excited grin). Render 4 clean jagged torn warm-paper strips (#F5F2EB) with sharp mature dark charcoal-ink (#18191D) calligraphy: top strip \"{strip1}\", second right strip \"{strip2}\", third right strip \"{strip3}\", and make the fourth bottom-right torn strip matte charcoal-black (#18191D) paper with crisp vivid glacier lime green (#C6FF00) lettering reading \"{strip4}\". Keep the lower-left completely clean with NO stickers. Zero typos."
     },
     {
       "id": "B05",
       "group": "B · 活人感手写涂鸦 Vlog",
-      "name": "极净浅白底大特写 × 墨绿超大年龄手写 + 右侧竖排白边毛笔",
+      "name": "极净暖白底笃定特写 × 墨绿干笔大年龄 + 右侧墨黑竖排毛笔（零涂鸦）",
       "bestFor": "36 岁自我宣言、年龄焦虑反击、高记忆点个人 IP 置顶",
       "refImage": "assets/templates/B05.jpg",
       "slots": ["ageNum", "verticalLine", "smallNote"],
-      "promptTemplate": "Recreate the exact bright clean off-white studio close-up composition, oversized chunky dark forest-green handwritten brush numbers at upper left, bold vertical black calligraphic Chinese text with crisp white sticker border down the right side, and minimal yellow hand-drawn star/dash doodles of the second reference image, while replacing the person with the exact person from the first reference image wearing a textured dark forest-green knit sweater with a natural, lively, confident smiling expression (natural grounded gesture such as adjusting glasses or relaxed smile suited to a 36-year-old man, avoiding overly girly pink hearts). Upper-left giant forest-green brush text \"{ageNum}\", right vertical white-outlined black calligraphy \"{verticalLine}\", lower-left small black handwritten note \"{smallNote}\". Do NOT include any play triangle icon or outer frame lines. Crisp legible Chinese."
+      "promptTemplate": "Create a clean, mature editorial portrait cover inspired ONLY by the minimalist layout structure of the second reference image (bright clean warm-off-white studio backdrop #F5F3EE, giant dark forest-green calligraphic age number at upper left, bold vertical ink-black Chinese brushwork down the right edge), while STRICTLY REMOVING ALL cute doodles (ZERO pink hearts, ZERO yellow diagonal slashes //, ZERO stars, ZERO plus signs, ZERO squiggles, ZERO play button, ZERO border lines). Replace the person with the exact person from the first reference image wearing a textured dark charcoal-olive heavyweight knit sweater. CRITICAL EXPRESSION ALIGNMENT: Do NOT copy any hands-on-cheeks open-mouth cute pose! Show a grounded, resolute, mature portrait looking directly into the camera with steady determined eyes and a composed closed-mouth expression matching the title mood. Upper-left oversized bold matte dark forest-green (#1E4635) dry-brush text \"{ageNum}\", right crisp bold vertical ink-black (#18191D) calligraphy \"{verticalLine}\", lower-left clean small ink-black note \"{smallNote}\" with a thin dark charcoal underline. Zero cute elements, zero typos."
     },
     {
       "id": "B06",
@@ -170,29 +199,29 @@
     {
       "id": "B07",
       "group": "B · 活人感手写涂鸦 Vlog",
-      "name": "真实明亮空间 × 前景白边竖大拇指贴纸 + 顶部亮黄小涂鸦",
-      "bestFor": "居家/桌面改造、零门槛保姆级好物/环境分享（可不露脸！）",
+      "name": "不露脸极简空间实拍 × 前景白边大拇指 + 暖瓷白/酸橙绿（零涂鸦）",
+      "bestFor": "居家/桌面工作台改造、零门槛好物与环境分享（可不露脸！）",
       "refImage": "assets/templates/B07.jpg",
       "slots": ["topLine", "botLine1", "botLine2", "sceneDesc"],
-      "promptTemplate": "Recreate the exact bright natural-light interior photography with a crisp white-outlined foreground thumbs-up hand sticker on the lower right, clean casual white top handwritten title flanked by bright yellow doodle dashes, and bold white-outlined dark handwritten bottom-left title of the second reference image. Show a clean tasteful real-life scene ({sceneDesc}) with a realistic foreground hand giving a thumbs-up outlined in crisp white sticker stroke. Top centered white handwritten title \"{topLine}\" with small yellow accent dashes; lower-left bold dark handwritten title with crisp white outline reading \"{botLine1}\" and \"{botLine2}\". Do NOT include any watermark text. Crisp legible Chinese."
+      "promptTemplate": "Recreate the exact real-life interior showcase cover layout with a crisp white-outlined foreground thumbs-up hand sticker on the lower right of the reference image, with ZERO cute doodles (NO yellow dashes, NO sparkle stars, NO watermark text). Show a clean, mature, atmospheric real-life scene ({sceneDesc}) with a realistic adult foreground hand giving a confident thumbs-up outlined in a clean thin white sticker edge. Top centered crisp bold Chinese title in warm porcelain white (#F7F4EE) with clean subtle natural shadow reading \"{topLine}\" (NO yellow doodle lines). Lower-left bold high-contrast Chinese typography: line 1 in warm porcelain white (#F7F4EE) with crisp dark outline reading \"{botLine1}\", line 2 in vivid glacier lime green (#C6FF00) with crisp dark outline reading \"{botLine2}\". Crisp editorial photography, zero typos."
     },
     {
       "id": "B08",
       "group": "B · 活人感手写涂鸦 Vlog",
-      "name": "暖黄灯光松弛居家抱电脑 × 左上白手写 + 亮粉手绘小气泡",
+      "name": "暖黄灯光松弛居家抱电脑 × 左上白手写 + 暖琥珀橙手绘小气泡",
       "bestFor": "反内耗、反拖延、下班自由安排、松弛感工作流",
       "refImage": "assets/templates/B08.jpg",
       "slots": ["line1", "line2", "line3", "bubbleWord"],
-      "promptTemplate": "Recreate the exact cozy warm-lit evening indoor relaxation scene of the second reference image: the exact person from the first reference image wearing comfortable dark loungewear sitting relaxed with a laptop on their lap, stretching arms freely with a peaceful happy smile under warm bedside/desk lamp light. Upper-left casual white handwritten brush Chinese text in three staggered lines: \"{line1}\", \"{line2}\", \"{line3}\", paired with a small bright magenta-pink hand-drawn speech bubble reading \"{bubbleWord}\" in white. Warm cinematic home ambiance, crisp legible Chinese."
+      "promptTemplate": "Recreate the exact cozy warm-lit evening indoor relaxation scene of the second reference image (STRICTLY replacing ALL pink/magenta colors with bold warm amber-orange #F59E0B / #EA580C accents for a grounded masculine look; ZERO pink anywhere): the exact person from the first reference image wearing comfortable dark loungewear sitting relaxed with a laptop on their lap, stretching arms freely with a peaceful happy smile under warm bedside/desk lamp light. Upper-left casual white handwritten brush Chinese text in three staggered lines: \"{line1}\", \"{line2}\", \"{line3}\", paired with a small bold warm-orange hand-drawn speech bubble reading \"{bubbleWord}\" in crisp white, plus two tiny warm-amber accent dashes. Warm cinematic home ambiance, crisp legible Chinese."
     },
     {
       "id": "B09",
       "group": "B · 活人感手写涂鸦 Vlog",
-      "name": "暖白墙书架实景 × 人物背后荧光黄手绘轮廓线 + 右上红字错落手写",
+      "name": "书架暖白墙极简实景 × 深墨炭黑毛笔 + 酸橙绿单点高光块（去红去涂鸦）",
       "bestFor": "深度热爱、书房思考、个人精神出口与情绪共鸣",
       "refImage": "assets/templates/B09.jpg",
       "slots": ["bigWord", "subLine1", "subLine2"],
-      "promptTemplate": "Recreate the exact editorial home-study corner portrait of the second reference image: textured off-white wall on the right, authentic bookshelf/vinyl/desk gear on the left, the exact person from the first reference image sitting thoughtfully holding a notebook and pen, framed by a lively loose hand-drawn bright-yellow highlighter outline tracing around their silhouette. On the clean off-white upper-right wall space, render bold vivid crimson-red handwritten Chinese typography with one oversized hero word \"{bigWord}\" flanked by staggered medium handwritten lines \"{subLine1}\" and \"{subLine2}\" plus tiny yellow doodle accents. Authentic tactile warmth, zero misspelled Chinese."
+      "promptTemplate": "Recreate the exact editorial home-study corner portrait composition of the second reference image (textured warm off-white wall on the right, authentic bookshelf and desk gear on the left), EXCEPT apply a strictly mature dark-ink editorial palette and ZERO cute doodles (NO red text, NO yellow musical notes, NO curly arrows, NO sparkle stars, NO childish yellow scribbles). Replace the person with the exact person from the first reference image wearing a dark charcoal overshirt over a warm-white tee (NO beanie), sitting calmly in his study holding an open notebook and pen with a composed, reflective expression matching the title mood (NO forced grin). Add only ONE crisp minimal thin glacier-lime-green (#C6FF00) geometric contour line subtly framing the left shoulder/silhouette. On the clean warm off-white upper-right wall space, render sharp mature dark charcoal-ink (#18191D) calligraphic Chinese typography: oversized hero word \"{bigWord}\" backed by a clean rectangular matte glacier-lime-green (#C6FF00) marker highlight block, flanked below by clean dark charcoal-ink lines \"{subLine1}\" and \"{subLine2}\". Zero red, zero cute doodles, zero typos."
     }
   ]
 }
